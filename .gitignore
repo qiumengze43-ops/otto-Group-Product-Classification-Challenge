@@ -6,3 +6,4 @@ __pycache__/
 *.csv
 *.npy
 cache_nn100/
+docs/
